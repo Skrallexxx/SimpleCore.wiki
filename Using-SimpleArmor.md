@@ -25,5 +25,5 @@ yourArmorItem = new SimpleArmor(yourArmorMaterial, yourRenderer, 0).modId("yourM
 **Example:**
 
 ```java
-yourArmorItem = new SimpleArmor(yourArmorMaterial, yourRenderer, 1).modId("yourModId").setType("yourArmorType").setTab(CreativeTabs.tabCombat).setUnlocalizedName("your_armor_item");
+yourArmorItem = new SimpleArmor(yourArmorMaterial, yourRenderer, 1).modId("yourModId").setType("yourArmorType").setUnlocalizedName("your_armor_item");
 ```
