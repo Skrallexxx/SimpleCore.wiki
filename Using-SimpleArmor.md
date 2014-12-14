@@ -1,6 +1,6 @@
 **Using SimpleArmor**
 
-Creates a basic armor item, such as the Copper Chestplate. Note that this won't include any methods that are already in SimpleItem.
+Creates a basic armor item, such as the Copper Chestplate. Note that this won't include any methods that are already detailed in the [SimpleItem](https://github.com/AleXndrTheGr8st/SimpleCore/wiki/Using-SimpleItem) wiki page.
 
 **Usage:**
 
