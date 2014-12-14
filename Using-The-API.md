@@ -2,3 +2,4 @@ Below are rough tutorials on how to use some aspects of the API. If you have any
 
 **Contents:**
 * [Using SimpleBlock](https://github.com/AleXndrTheGr8st/SimpleCore/wiki/Using-SimpleBlock)
+* [Using SimpleItem](https://github.com/AleXndrTheGr8st/SimpleCore/wiki/Using-SimpleItem)
