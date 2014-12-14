@@ -1,1 +1,5 @@
-Welcome to the SimpleCore wiki!
+_**Welcome to the SimpleCore wiki!**_
+
+For information about **localisations** and translations, see the [Localisations](https://github.com/AleXndrTheGr8st/SimpleCore/wiki/Localisations) wiki page.
+
+For tutorials on **how to use the API**, see the [Using The API](https://github.com/AleXndrTheGr8st/SimpleCore/wiki/Using-The-API) wiki page.
