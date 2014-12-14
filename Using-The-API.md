@@ -6,3 +6,6 @@ Below are rough tutorials on how to use some aspects of the API. If you have any
 **Items:**
 * [Using SimpleItem](https://github.com/AleXndrTheGr8st/SimpleCore/wiki/Using-SimpleItem)
 * [Using SimpleArmor](https://github.com/AleXndrTheGr8st/SimpleCore/wiki/Using-SimpleArmor)
+* [Using SimpleAxe](https://github.com/AleXndrTheGr8st/SimpleCore/wiki/Using-SimpleAxe)
+* [Using SimpleBow](https://github.com/AleXndrTheGr8st/SimpleCore/wiki/Using-SimpleBow)
+* [Using SimpleBucket](https://github.com/AleXndrTheGr8st/SimpleCore/wiki/Using-SimpleBucket)
